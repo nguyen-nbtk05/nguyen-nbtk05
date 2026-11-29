@@ -4,7 +4,7 @@ Computer Networks & Data Communications Undergraduate at 📖 [Da Lat University
 
 <p align="left">
   <img height="180" align="middle" src="https://github-stats-extended.vercel.app/api?username=nguyen-nbtk05&rank_icon=github&show_icons=true&include_all_commits=true&theme=vue&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR" />
-  &mdash; &mdash; &mdash;
+  &mdash; &mdash;
   <img height="180" align="middle" src="https://github-stats-extended.vercel.app/api/top-langs?username=nguyen-nbtk05&layout=compact&langs_count=20&theme=vue&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&hide=html,css,jinja,mdx,dockerfile,powershell,makefile,zig&size_weight=0.5&count_weight=0.5" />
 </p>
 
