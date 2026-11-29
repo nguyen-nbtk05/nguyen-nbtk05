@@ -27,11 +27,11 @@ Computer Networks & Data Communications Undergraduate at 📖 [Da Lat University
 ### Contact me
 
 <p align="left">
-  <a href="mailto:nguyen.nbtk05@gmail.com"><img src="https://api.iconify.design/lucide/mail.svg?color=%23EA4335" width="35" alt="Email" /></a>
+  <a href="mailto:nguyen.nbtk05@gmail.com"><img src="https://api.iconify.design/lucide/mail.svg?color=%23EA4335" width="30" alt="Email" /></a>
   &ensp;
-  <a href="https://www.linkedin.com/in/nguyen-nbtk05/"><img src="https://api.iconify.design/feather/linkedin.svg?color=%230077B5" width="35" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/nguyen-nbtk05/"><img src="https://api.iconify.design/feather/linkedin.svg?color=%230077B5" width="30" alt="LinkedIn" /></a>
   &ensp;
-  <a href="https://x.com/nguyen_nbtk05"><img src="https://api.iconify.design/bi/twitter-x.svg?color=%23000000" width="35" alt="X" /></a>
+  <a href="https://x.com/nguyen_nbtk05"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/bi/twitter-x.svg?color=%23FFFFFF"><img src="https://api.iconify.design/bi/twitter-x.svg?color=%23000000" width="30" alt="X" /></picture></a>
 </p>
 
 ---
