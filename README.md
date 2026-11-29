@@ -1,105 +1,17 @@
-# Hi there! I'm [Nora](https://nguyen-nbtk05.id.vn/) 👋
+### Hi, I'm [Nora](https://nguyen-nbtk05.id.vn/) 🐧
 
-<p align="center">
-  <img src="https://m.h4ck.org.cn/@nguyen-nbtk05?name=nguyen-nbtk05&theme=original-new&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" />
-</p>
-
-## ✨ Who am I?
-> Computer Networks & Data Communications Student
-
-I'm [Nora](https://nguyen-nbtk05.id.vn/) - An individual with a strong technical inclination and a deep interest in **Linux systems**, **Networking** and **Cybersecurity**, combining academic training with hands-on practice to build secure, resilient systems.
-
-## 🛠️ Skills & Tools
-
-<table>
-  <thead>
-    <tr>
-      <th align="left">Category</th>
-      <th align="left">Skills &amp; Tools</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Programming</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="SQL" />
-      </td>
-    </tr>
-    <tr>
-      <td><strong>Linux</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black" alt="Linux" />
-        <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white" alt="Bash" />
-      </td>
-    </tr>
-    <tr>
-      <td><strong>Networking &amp; Analysis</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&amp;logo=cisco&amp;logoColor=white" alt="Cisco Packet Tracer" />
-        <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&amp;logo=wireshark&amp;logoColor=white" alt="Wireshark" />
-        <img src="https://img.shields.io/badge/Mininet-0288D1?style=for-the-badge" alt="Mininet" />
-        <img src="https://img.shields.io/badge/YARA-CC0000?style=for-the-badge" alt="YARA" />
-      </td>
-    </tr>
-    <tr>
-      <td><strong>Tools</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
-        <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-## 📊 Github Stats
-<div align="left">
-      <table>
-        <tr>
-          <td>
-            <a href="https://github.com/nguyen-nbtk05/github-stats#gh-dark-mode-only">
-              <img
-                align="center"
-                src="https://github.com/nguyen-nbtk05/github-stats/blob/generated/overview.svg#gh-dark-mode-only"
-              />
-            </a>
-            <a href="https://github.com/nguyen-nbtk05/github-stats#gh-light-mode-only">
-              <img
-                align="center"
-                src="https://github.com/nguyen-nbtk05/github-stats/blob/generated/overview.svg#gh-dark-mode-only#gh-light-mode-only"
-              />
-            </a>
-          </td>
-          <td>
-            <a href="https://github.com/nguyen-nbtk05/github-stats#gh-dark-mode-only">
-              <img
-                align="center"
-                src="https://github.com/nguyen-nbtk05/github-stats/blob/generated/languages.svg#gh-dark-mode-only"
-              />
-            </a>
-            <a href="https://github.com/nguyen-nbtk05/github-stats#gh-light-mode-only">
-              <img
-                align="center"
-                src="https://github.com/nguyen-nbtk05/github-stats/blob/generated/languages.svg#gh-dark-mode-only#gh-light-mode-only"
-              />
-            </a>
-          </td>
-        </tr>
-      </table>
-    </div>
-
-## 📫 Contact me
+Computer Networks & Data Communications Undergraduate at 📖 [Da Lat University](https://dlu.edu.vn/), with a strong technical mindset and a deep interest in **Networking** and **Linux Systems**.
 
 <p align="left">
-  <a href="mailto:nguyen.nbtk05@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail" /></a>
-  <a href="https://x.com/nguyen_nbtk05" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" /></a>
+  <img height="180" align="middle" src="https://github-stats-extended.vercel.app/api?username=nguyen-nbtk05&rank_icon=github&show_icons=true&include_all_commits=true&theme=vue&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR" />
+  &mdash; &mdash;
+  <img height="180" align="middle" src="https://github-stats-extended.vercel.app/api/top-langs?username=nguyen-nbtk05&layout=compact&langs_count=20&theme=vue&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&hide=html,css,jinja,mdx,dockerfile,powershell,makefile,zig&size_weight=0.5&count_weight=0.5" />
 </p>
-🎨 Every project starts with the right foundation. Here's what powers my work:
 
 ---
 
 <p align="center">
-  <strong>💙✨ “Turning data into decisions — and dreams into reality.” ✨💙</strong>
+  <em>“We spend our entire lives adding a fleeting touch of flavor to the world.”</em>
+  <br>
+  <sub>— Sun Pin (孙频), Salt (盐)</sub>
 </p>
