@@ -10,8 +10,9 @@ Computer Networks & Data Communications Undergraduate at 📖 [Da Lat University
     </summary>
     <p align="center">
       <samp>
-        [ <a href="https://nguyen-nbtk05.id.vn/">About me</a> .
-        <a href="https://nguyen-nbtk05.id.vn/blogs">Blogs</a> .
+        [ <a href="https://nguyen-nbtk05.id.vn/">About me</a> ·
+        <a href="https://nguyen-nbtk05.id.vn/blogs">Blogs</a> ·
+        <a href="https://www.linkedin.com/in/nguyen-nbtk05/">Linkedin</a> ·
         <a href="https://github.com/sponsors/nguyen-nbtk05">Sponsor</a> ]
       </samp>
     </p>
@@ -28,6 +29,13 @@ Computer Networks & Data Communications Undergraduate at 📖 [Da Lat University
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=nguyen-nbtk05&repo=Tsuru-chan%2FAutomated-Web-Vulnerability&disable_animations=false&theme=vue&card_width=750)](https://github.com/Tsuru-chan/Automated-Web-Vulnerability)
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=nguyen-nbtk05&repo=MajoKyo%2Fnovel-translate-cli&show_owner=true&disable_animations=false&theme=buefy&card_width=750)](https://github.com/MajoKyo/novel-translate-cli)
+
+---
+
+### Contact me
+- Email: [Nguyên Nguyễn](mailto:nguyen.nbtk05@gmail.com)
+- Telegram: [Nora](https://t.me/nguyen_nbtk05)
+- X: [@nguyen_nbtk05](https://x.com/nguyen_nbtk05)
 
 ---
 
