@@ -14,25 +14,22 @@ Computer Networks & Data Communications Undergraduate at 📖 [Da Lat University
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=nguyen-nbtk05&repo=MajoKyo%2Fnovel-translate-cli&show_owner=true&disable_animations=false&theme=buefy&card_width=750)](https://github.com/MajoKyo/novel-translate-cli)
 
-<p align="center">
-  <samp>
-    [ <a href="https://nguyen-nbtk05.id.vn/">About me</a> .
-    <a href="https://nguyen-nbtk05.id.vn/blogs">Blogs</a> .
-    <a href="https://github.com/sponsors/nguyen-nbtk05">Sponsor</a> ]
-  </samp>
-</p>
-
 ---
 
-### Contact me
-
-<p align="left">
-  <a href="mailto:nguyen.nbtk05@gmail.com"><img src="https://api.iconify.design/lucide/mail.svg?color=%23EA4335" width="30" alt="Email" /></a>
-  &ensp;
-  <a href="https://www.linkedin.com/in/nguyen-nbtk05/"><img src="https://api.iconify.design/feather/linkedin.svg?color=%230077B5" width="30" alt="LinkedIn" /></a>
-  &ensp;
-  <a href="https://x.com/nguyen_nbtk05"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/bi/twitter-x.svg?color=%23FFFFFF"><img src="https://api.iconify.design/bi/twitter-x.svg?color=%23000000" width="30" alt="X" /></picture></a>
-</p>
+<details>
+    <summary>
+      <samp>
+        <b>More Info</b>
+      </samp>
+    </summary>
+    <p align="center">
+      <samp>
+        [ <a href="https://nguyen-nbtk05.id.vn/">About me</a> .
+        <a href="https://nguyen-nbtk05.id.vn/blogs">Blogs</a> .
+        <a href="https://github.com/sponsors/nguyen-nbtk05">Sponsor</a> ]
+      </samp>
+    </p>
+  </details>
 
 ---
 
