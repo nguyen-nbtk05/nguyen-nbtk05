@@ -19,16 +19,16 @@ Computer Networks & Data Communications Undergraduate at 📖 [Da Lat University
 </details>
 
 <p align="left">
-  <img height="180" align="middle" src="https://github-stats-extended.vercel.app/api?username=nguyen-nbtk05&rank_icon=github&show_icons=true&include_all_commits=true&theme=vue&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR" />
+  <img height="180" align="middle" src="https://github-stats-extended.vercel.app/api?username=nguyen-nbtk05&amp;rank_icon=github&amp;show_icons=true&amp;include_all_commits=true&amp;theme_light=vue&amp;theme_dark=vue-dark&amp;role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR" />
   &mdash; &mdash;
-  <img height="180" align="middle" src="https://github-stats-extended.vercel.app/api/top-langs?username=nguyen-nbtk05&layout=compact&langs_count=20&theme=vue&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&hide=html,css,jinja,mdx,dockerfile,powershell,makefile,zig&size_weight=0.5&count_weight=0.5" />
+  <img height="180" align="middle" src="https://github-stats-extended.vercel.app/api/top-langs?username=nguyen-nbtk05&amp;layout=compact&amp;langs_count=20&amp;theme_light=vue&amp;theme_dark=vue-dark&amp;role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&amp;hide=html,css,jinja,mdx,dockerfile,powershell,makefile,zig&amp;size_weight=0.5&amp;count_weight=0.5" />
 </p>
 
 ### Top Contributions
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=nguyen-nbtk05&repo=Tsuru-chan%2FAutomated-Web-Vulnerability&disable_animations=false&theme=vue&card_width=750)](https://github.com/Tsuru-chan/Automated-Web-Vulnerability)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=nguyen-nbtk05&repo=Tsuru-chan%2FAutomated-Web-Vulnerability&disable_animations=false&theme_light=vue&amp;theme_dark=vue-dark&card_width=750)](https://github.com/Tsuru-chan/Automated-Web-Vulnerability)
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=nguyen-nbtk05&repo=MajoKyo%2Fnovel-translate-cli&show_owner=true&disable_animations=false&theme=buefy&card_width=750)](https://github.com/MajoKyo/novel-translate-cli)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=nguyen-nbtk05&repo=MajoKyo%2Fnovel-translate-cli&show_owner=true&disable_animations=false&theme_light=buefy&theme_dark=shades-of-purple&card_width=750)](https://github.com/MajoKyo/novel-translate-cli)
 
 ---
 
