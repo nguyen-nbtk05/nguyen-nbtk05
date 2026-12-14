@@ -61,13 +61,6 @@ Computer Networks & Data Communications Undergraduate at 📖 [Da Lat University
 
 ---
 
-### Contact me
-- Email: [Nguyên Nguyễn](mailto:nguyen.nbtk05@gmail.com)
-- Telegram: [Nora](https://t.me/nguyen_nbtk05)
-- X: [@nguyen_nbtk05](https://x.com/nguyen_nbtk05)
-
----
-
 <p align="center">
   <em>“We spend our entire lives adding a fleeting touch of flavor to the world.”</em>
   <br>
