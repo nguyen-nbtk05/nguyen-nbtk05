@@ -13,7 +13,8 @@ Computer Networks & Data Communications Undergraduate at 📖 [Da Lat University
         [ <a href="https://nguyen-nbtk05.id.vn/">About me</a> ·
         <a href="https://nguyen-nbtk05.id.vn/blogs">Blogs</a> ·
         <a href="https://www.linkedin.com/in/nguyen-nbtk05/">Linkedin</a> ·
-        <a href="https://github.com/sponsors/nguyen-nbtk05">Sponsor</a> ]
+        <a href="https://github.com/sponsors/nguyen-nbtk05">Sponsor</a> ·
+        <a href="mailto:nguyen.nbtk05@gmail.com">Contact</a>  ]
       </samp>
     </p>
 </details>
