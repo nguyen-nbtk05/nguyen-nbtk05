@@ -18,11 +18,40 @@ Computer Networks & Data Communications Undergraduate at 📖 [Da Lat University
     </p>
 </details>
 
-<p align="left">
-  <img height="180" align="middle" src="https://github-stats-extended.vercel.app/api?username=nguyen-nbtk05&amp;rank_icon=github&amp;show_icons=true&amp;include_all_commits=true&amp;theme_light=vue&amp;theme_dark=vue-dark&amp;role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR" />
-  &mdash; &mdash;
-  <img height="180" align="middle" src="https://github-stats-extended.vercel.app/api/top-langs?username=nguyen-nbtk05&amp;layout=compact&amp;langs_count=20&amp;theme_light=vue&amp;theme_dark=vue-dark&amp;role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&amp;hide=html,css,jinja,mdx,dockerfile,powershell,makefile,zig&amp;size_weight=0.5&amp;count_weight=0.5" />
-</p>
+<div align="left">
+      <table>
+        <tr>
+          <td>
+            <a href="https://github.com/nguyen-nbtk05/github-stats#gh-dark-mode-only">
+              <img
+                align="center"
+                src="https://github.com/nguyen-nbtk05/github-stats/blob/generated/overview.svg#gh-dark-mode-only"
+              />
+            </a>
+            <a href="https://github.com/nguyen-nbtk05/github-stats#gh-light-mode-only">
+              <img
+                align="center"
+                src="https://github.com/nguyen-nbtk05/github-stats/blob/generated/overview.svg#gh-dark-mode-only#gh-light-mode-only"
+              />
+            </a>
+          </td>
+          <td>
+            <a href="https://github.com/nguyen-nbtk05/github-stats#gh-dark-mode-only">
+              <img
+                align="center"
+                src="https://github.com/nguyen-nbtk05/github-stats/blob/generated/languages.svg#gh-dark-mode-only"
+              />
+            </a>
+            <a href="https://github.com/nguyen-nbtk05/github-stats#gh-light-mode-only">
+              <img
+                align="center"
+                src="https://github.com/nguyen-nbtk05/github-stats/blob/generated/languages.svg#gh-dark-mode-only#gh-light-mode-only"
+              />
+            </a>
+          </td>
+        </tr>
+      </table>
+    </div>
 
 ### Top Contributions
 
