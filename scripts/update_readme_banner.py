@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Update the active seasonal SVG banner in README.md on a weekly 4-season rotation.
+"""Update the active seasonal SVG banner in README.md on a daily 4-season rotation.
 
-Rotates cleanly in order: spring -> summer -> autumn -> winter every Monday
-00:00 (UTC+7), using a fixed Monday anchor so year transitions never skip a season.
+Rotates cleanly in order: spring -> summer -> autumn -> winter every day at
+00:00 (UTC+7), using a fixed anchor date so month/year transitions never skip a season.
 """
 
 from __future__ import annotations
@@ -16,9 +16,9 @@ ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 
 SEASONS = ("spring", "summer", "autumn", "winter")
-# Fixed Monday anchor mapped to index 3 ("winter") so week of 2026-12-21 starts on winter,
-# then rotates cleanly every Monday: spring -> summer -> autumn -> winter -> ...
-ANCHOR_MONDAY = date(2026, 12, 21)
+# Fixed anchor date mapped to index 3 ("winter") so 2026-12-22 starts on winter,
+# then rotates cleanly every day: spring -> summer -> autumn -> winter -> ...
+ANCHOR_DATE = date(2026, 12, 22)
 ANCHOR_INDEX = 3  # winter
 VN_TZ = timezone(timedelta(hours=7))
 
@@ -26,11 +26,11 @@ START_MARKER = "<!-- SEASON_BANNER_START -->"
 END_MARKER = "<!-- SEASON_BANNER_END -->"
 
 
-def compute_weekly_season(today: date | None = None) -> str:
+def compute_daily_season(today: date | None = None) -> str:
     if today is None:
         today = datetime.now(VN_TZ).date()
-    weeks_elapsed = (today - ANCHOR_MONDAY).days // 7
-    return SEASONS[(ANCHOR_INDEX + weeks_elapsed) % len(SEASONS)]
+    days_elapsed = (today - ANCHOR_DATE).days
+    return SEASONS[(ANCHOR_INDEX + days_elapsed) % len(SEASONS)]
 
 
 def render_banner_block(season: str) -> str:
@@ -87,12 +87,12 @@ def main() -> None:
         "--season",
         default="auto",
         choices=("auto", *SEASONS),
-        help="Force a specific season or 'auto' for weekly rotation (default: auto).",
+        help="Force a specific season or 'auto' for daily rotation (default: auto).",
     )
     parser.add_argument(
         "--date",
         default=None,
-        help="Optional ISO date (YYYY-MM-DD) for testing weekly schedule calculation.",
+        help="Optional ISO date (YYYY-MM-DD) for testing daily schedule calculation.",
     )
     parser.add_argument(
         "--dry-run",
@@ -103,7 +103,7 @@ def main() -> None:
 
     if args.season == "auto":
         ref_date = date.fromisoformat(args.date) if args.date else None
-        season = compute_weekly_season(ref_date)
+        season = compute_daily_season(ref_date)
     else:
         season = args.season
 

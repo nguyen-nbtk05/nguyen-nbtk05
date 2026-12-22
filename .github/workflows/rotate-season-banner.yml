@@ -2,12 +2,12 @@ name: Rotate Seasonal Banner
 
 on:
   schedule:
-    # Every Monday at 00:00 UTC+7 (Sunday 17:00 UTC)
-    - cron: "0 17 * * 0"
+    # Every day at 00:00 UTC+7 (17:00 UTC)
+    - cron: "0 17 * * *"
   workflow_dispatch:
     inputs:
       season:
-        description: "Season to display ('auto' uses weekly rotation)"
+        description: "Season to display ('auto' uses daily rotation)"
         required: false
         default: "auto"
         type: choice
