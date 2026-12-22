@@ -8,9 +8,7 @@
 </p>
 <!-- SEASON_BANNER_END -->
 
-### Hi, I'm [Nora](https://nguyen-nbtk05.id.vn/) 🐧
-
-I am an undergraduate student majoring in Computer Networks and Data Communications, with a strong technical mindset and a deep interest in **Networking** and **Linux Systems**.
+I am an undergraduate student majoring in **Computer Networks** and **Data Communications**, with a strong technical mindset and a deep interest in **Networking** and **Linux Systems**.
 
 <details>
     <summary>
