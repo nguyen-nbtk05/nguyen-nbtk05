@@ -8,7 +8,7 @@
 </p>
 <!-- SEASON_BANNER_END -->
 
-I am an undergraduate student majoring in **Computer Networks** and **Data Communications**, with a strong technical mindset and a deep interest in **Networking** and **Linux Systems**.
+I'm an undergraduate student majoring in **Computer Networks** and **Data Communications**, with a strong technical mindset and a deep interest in **Networking** and **Linux Systems**.
 
 <details>
     <summary>
