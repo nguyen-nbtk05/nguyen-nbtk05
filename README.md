@@ -1,14 +1,14 @@
 <!-- SEASON_BANNER_START -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/winter-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banners/winter-light.svg" />
-    <img alt="Winter seasonal banner" src="./assets/banners/winter-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/autumn-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banners/autumn-light.svg" />
+    <img alt="Autumn seasonal banner" src="./assets/banners/autumn-light.svg" width="100%" />
   </picture>
 </p>
 <!-- SEASON_BANNER_END -->
 
-I am an undergraduate student majoring in **Computer Networks** and **Data Communications**, with a strong technical mindset and a deep interest in **Networking** and **Linux Systems**.
+I'm an undergraduate student majoring in **Computer Networks** and **Data Communications**, with a strong technical mindset and a deep interest in **Networking** and **Linux Systems**.
 
 <details>
     <summary>
