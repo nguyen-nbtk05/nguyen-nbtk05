@@ -1,9 +1,9 @@
 <!-- SEASON_BANNER_START -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/spring-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banners/spring-light.svg" />
-    <img alt="Spring seasonal banner" src="./assets/banners/spring-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/summer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banners/summer-light.svg" />
+    <img alt="Summer seasonal banner" src="./assets/banners/summer-light.svg" width="100%" />
   </picture>
 </p>
 <!-- SEASON_BANNER_END -->
